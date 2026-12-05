@@ -1,5 +1,9 @@
 # Ideogram 4 Image ComfyUI One-Click
 
+![Ideogram 4 Image ComfyUI One-Click](docs/banner.png)
+
+**[Deploy on Runpod](https://console.runpod.io/deploy?template=uhvnoz8ypz)** · New to Runpod? Start with the [short guide](docs/runpod-readme.md).
+
 [![Runpod](https://api.runpod.io/badge/acdevmedia/comfyui-ideogram)](https://console.runpod.io/hub/listing/acdevmedia/comfyui-ideogram)
 
 Ideogram 4 running locally in ComfyUI: the undistilled base checkpoint and fal's Instant distilled checkpoint, with text-to-image and image-to-image in one package. Version 4 is the latest downloadable open-weight Ideogram family; hosted Ideogram 4.5 has no published weights and is not included.
